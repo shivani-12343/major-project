@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GitHub code</h1>
+        <div class="search-container">
+            <input type="text" id="username" placeholder="Enter GitHub username" />
+            <button id="search-btn">Search</button>
+        </div>
+        <div id="user-profile" class="user-profile hidden">
+            <div class="profile-header">
+                <img id="avatar" src="" alt="User Avatar" />
+                <div class="profile-info">
+                    <h2 id="name"></h2>
+                    <p id="username-display"></p>
+                    <p id="bio"></p>
+                    <p id="location"></p>
+                    <p id="stats">Followers: <span id="followers"></span> | Following: <span id="following"></span></p>
+                    <a id="profile-link" href="" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div id="repositories" class="repositories hidden">
+            <h3>Repositories</h3>
+            <div id="repo-list"></div>
+        </div>
+        <div id="error-message" class="error hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
